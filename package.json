@@ -1,13 +1,13 @@
 {
   "name": "expenseiq",
   "version": "1.0.0",
-  "description": "Expense Tracker with Data Visualization — B.Tech CSE Project, GLA University",
+  "description": "Expense Tracker with Data Visualization  ",
   "main": "app.js",
   "scripts": {
     "start": "node app.js",
     "dev": "nodemon app.js"
   },
-  "author": "Kapil Patel",
+  "author": "madhav sharma",
   "license": "MIT",
   "dependencies": {
     "bcryptjs": "^2.4.3",
